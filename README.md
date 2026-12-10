@@ -21,4 +21,8 @@ Import in this order:
 - Built and tested on a personal developer instance (Brazil release) with demo data only.
 
 ## Screenshots
-_Add screenshots of the Home list and the Record page with the Assign to me button._
+<img width="956" height="292" alt="image" src="https://github.com/user-attachments/assets/b89f3d03-c3c2-4dc5-af0d-01d20ed8f2a6" />
+
+<img width="951" height="475" alt="image" src="https://github.com/user-attachments/assets/87f32634-3096-476e-b50c-98a617fc32ad" />
+
+
